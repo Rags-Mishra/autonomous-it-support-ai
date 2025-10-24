@@ -1,0 +1,6 @@
+ticket_id,title,description,category,priority,status,user_role
+1,Laptop not turning on,My laptop shuts down suddenly and now it won’t turn on even when plugged in.,Hardware,High,Pending,Student
+2,Email not syncing,Outlook isn't syncing with my organization email since yesterday.,Software,Medium,Pending,Employee
+3,Wi-Fi connectivity issue,Disconnecting frequently and very low speed inside office.,Network,High,In Progress,Teacher
+4,Forgot system password,I forgot my Windows password and need access urgently.,Access,Urgent,Resolved,Employee
+5,Blue screen error,System keeps restarting with a blue screen since installing last update.,Hardware,High,Pending,Student
